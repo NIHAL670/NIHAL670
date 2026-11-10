@@ -4,7 +4,7 @@
 
 <p align="center">
 <b>AI Trainer & ML Engineer</b> · LLM Evaluation · Code Review · Agentic-Coding Benchmarks<br>
-M.Tech, Artificial Intelligence & Machine Learning — <b>IIT Delhi</b>
+B.Tech, Artificial Intelligence & Machine Learning — <b>AKGEC Ghaziabad</b>
 </p>
 
 <p align="center">
