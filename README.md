@@ -21,7 +21,7 @@ B.Tech, Artificial Intelligence & Machine Learning — <b>AKGEC Ghaziabad</b>
 
 I evaluate frontier language models and build the systems that grade them. As an **AI Trainer at Handshake AI**, I author agentic-coding evaluation tasks, build deterministic graders, and diagnose exactly where models fail. At **AfterQuery** I shipped expert benchmark tasks capturing real computer work that today's best AI agents cannot yet do.
 
-I bring graduate-level depth in machine learning (IIT Delhi), production software-engineering experience, and a habit of reporting results honestly — separating genuine model errors from specification defects, and documenting gaps rather than tuning a metric.
+I bring a solid machine-learning foundation (B.Tech in AI & ML), production software-engineering experience, and a habit of reporting results honestly — separating genuine model errors from specification defects, and documenting gaps rather than tuning a metric.
 
 **Available for:** LLM evaluation · code review of model output · response ranking & comparison · STEM / ML reasoning projects · ML Engineer, AI Engineer and Software Engineer roles.
 
@@ -31,7 +31,7 @@ I bring graduate-level depth in machine learning (IIT Delhi), production softwar
 
 | | |
 |---|---|
-| 🎓 **Education** | M.Tech in AI & ML, IIT Delhi (CGPA 8.0/10) · B.Tech in AI & ML |
+| 🎓 **Education** | B.Tech in AI & ML, AKGEC Ghaziabad (CGPA 8.0/10) |
 | 🧪 **Model evaluation** | Two frontier-model evaluation contracts — Handshake AI (2025 – present) and AfterQuery (2026) |
 | ✅ **Grading rigour** | Deterministic harnesses with automated rubrics of **100+ checks** per larger task; every task cleared quality gates |
 | 🔍 **Reward auditing** | Found and documented reward hacking in my own agent-evaluation environment (stalling out-scores solving) |
@@ -120,8 +120,7 @@ Per-coin stacked-LSTM forecasters for BTC, ETH, BNB, XRP and DOGE on 60-day slid
 
 ### Education
 
-- **M.Tech, Artificial Intelligence and Machine Learning** — Indian Institute of Technology (IIT) Delhi · CGPA 8.0/10 · 2022 – 2024
-- **B.Tech, Artificial Intelligence and Machine Learning** — Ajay Kumar Garg Engineering College, Ghaziabad · 2018 – 2022
+- **B.Tech, Artificial Intelligence and Machine Learning** — Ajay Kumar Garg Engineering College, Ghaziabad · CGPA 8.0/10 · 2018 – 2022
 
 ---
 
