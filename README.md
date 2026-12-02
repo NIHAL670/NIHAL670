@@ -120,7 +120,7 @@ Per-coin stacked-LSTM forecasters for BTC, ETH, BNB, XRP and DOGE on 60-day slid
 
 ### Education
 
-- **B.Tech, Artificial Intelligence and Machine Learning** — Ajay Kumar Garg Engineering College, Ghaziabad · CGPA 8.0/10 · 2018 – 2022
+- **B.Tech, Artificial Intelligence and Machine Learning** — Ajay Kumar Garg Engineering College, Ghaziabad · CGPA 8.0/10
 
 ---
 
